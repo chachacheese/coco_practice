@@ -1,67 +1,51 @@
-# =========================
 # Python
-# =========================
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
 
-# =========================
-# Virtual Environment
-# =========================
+# Virtual env
 .venv/
 venv/
 env/
-ENV/
 
-# =========================
-# Jupyter / VSCode
-# =========================
-.ipynb_checkpoints/
+# Editor
 .vscode/
 .idea/
+.ipynb_checkpoints/
 
-# =========================
-# OS files
-# =========================
+# OS
 .DS_Store
 Thumbs.db
 
-# =========================
-# Logs
-# =========================
-*.log
-
-# =========================
-# Environment variables (비밀번호 등)
-# =========================
+# Secrets
 .env
 .env.*
 *.env
 
-# =========================
-# Large datasets (COCO, filtered, etc.)
-# =========================
-data/raw/
-data/filtered/
-data/cvat_subset*/
-data/dataset/
-data/crops/
+# Logs
+*.log
 
-# =========================
-# CVAT / export / zip
-# =========================
-*.zip
-
-# =========================
 # Model files
-# =========================
 *.pt
 *.pth
 *.ckpt
 
-# =========================
-# Temporary files
-# =========================
-tmp/
-temp/
+# Zip files
+*.zip
+
+# Ignore everything inside data
+data/**
+
+# But keep folder placeholders
+!data/
+!data/raw/
+!data/raw/.gitkeep
+!data/filtered/
+!data/filtered/.gitkeep
+!data/filtered/train/
+!data/filtered/train/.gitkeep
+!data/filtered/val/
+!data/filtered/val/.gitkeep
+!data/cvat_subset/
+!data/cvat_subset/.gitkeep
+!data/dataset/
+!data/dataset/.gitkeep
